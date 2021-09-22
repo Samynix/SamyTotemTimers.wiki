@@ -1,0 +1,5 @@
+- Test with all totem lists
+- Test with zero totems in all list
+- Test with totems in all list
+- Test special totems. Magma, Grounding, Windfury and normal totems
+- Test zoning while having totems out
